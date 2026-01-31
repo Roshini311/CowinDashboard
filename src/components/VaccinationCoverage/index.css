@@ -1,0 +1,13 @@
+/* Write your CSS here */
+.vaccination-coverage-container {
+  background-color: #1c1c2b;
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+.chart-heading {
+  color: #cbd5e1;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
